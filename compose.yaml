@@ -1,6 +1,6 @@
 services:
   youtrack:
-    image: jetbrains/youtrack:2026.2.19884
+    image: jetbrains/youtrack:2026.3.21046
     container_name: youtrack
     restart: unless-stopped
     volumes:
